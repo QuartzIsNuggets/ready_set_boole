@@ -1,0 +1,2 @@
+depend: standard-library-2.3 bits-1.0.0 parsing-0.0.6
+include: src
